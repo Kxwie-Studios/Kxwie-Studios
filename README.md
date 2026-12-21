@@ -9,7 +9,7 @@ Building Java and Rust obfuscators, Windows anti-tamper tools, and applied AI wo
 - [**kxwieguard**](https://github.com/Kxwie-Studios/kxwieguard) — Java obfuscator for JDK 21+ built on ASM 9 (`v2.0.0`)
 - [**kiwi-vm**](https://github.com/Kxwie-Studios/kiwi-vm) — Rust bytecode VM & obfuscator with build-secret polymorphism (`v1.1.0`)
 - [**kiwi-shield**](https://github.com/Kxwie-Studios/kiwi-shield) — Rust obfuscator & Windows anti-tamper crate (`v1.1.0`)
-- **Kiwi Tweaks** — Reversible Windows latency and performance optimization tooling
+- **Kiwi Tweaks** — Windows latency and performance optimization tool
 
 **Stack**
 
