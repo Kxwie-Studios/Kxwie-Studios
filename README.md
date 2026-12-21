@@ -6,16 +6,16 @@ Building Java and Rust obfuscators, PE32+ binary analysis tools, Windows anti-ta
 
 **Projects**
 
-- [**kxwieguard**](https://github.com/Kxwie-Studios/kxwieguard) — Java obfuscator for JDK 21+ built on ASM 9 (2.0.0)
-- [**kiwi-vm**](https://github.com/Kxwie-Studios/kiwi-vm) — Rust bytecode VM & obfuscator with build-secret polymorphism (1.1.0)
-- [**kiwi-shield**](https://github.com/Kxwie-Studios/kiwi-shield) — Rust obfuscator & Windows anti-tamper crate (1.1.0)
-- [**pe-lens**](https://github.com/Kxwie-Studios/pe-lens) — PE32+ binary & obfuscation analyzer in Rust (1.0.0)
-- [**evalspec**](https://github.com/Kxwie-Studios/evalspec) — LLM & agent evaluation harness in Python (1.0.0)
+- [**kxwieguard**](https://github.com/Kxwie-Studios/kxwieguard) — Java obfuscator for JDK 21+ built on ASM 9 (`v2.0.0`)
+- [**kiwi-vm**](https://github.com/Kxwie-Studios/kiwi-vm) — Rust bytecode VM & obfuscator with build-secret polymorphism (`v1.1.0`)
+- [**kiwi-shield**](https://github.com/Kxwie-Studios/kiwi-shield) — Rust obfuscator & Windows anti-tamper crate (`v1.1.0`)
+- [**pe-lens**](https://github.com/Kxwie-Studios/pe-lens) — PE32+ binary & obfuscation analyzer in Rust (`v1.0.0`)
+- [**evalspec**](https://github.com/Kxwie-Studios/evalspec) — LLM & agent evaluation harness in Python (`v1.0.0`)
 - **Kiwi Tweaks** — Windows latency and performance optimization tool
 
 **Stack**
 
-Rust · Java · Python · Win32 / PE32+ · ASM 9 · Reverse Engineering · Applied AI
+`Rust` · `Java` · `Python` · `Win32 / PE32+` · `ASM 9` · `Reverse Engineering` · `Applied AI`
 
 ---
 
