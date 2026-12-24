@@ -6,11 +6,11 @@ Building Java/JNI and Rust obfuscators, desktop PE32+ binary analysis tools, Win
 
 **Projects**
 
-- [**kiwi-guard**](https://github.com/Kxwie-Studios/kiwi-guard) — Java obfuscator for JDK 17+ with polymorphic MBA, mod framework protection & CLI presets (`v2.2.0`)
-- [**kiwi-native**](https://github.com/Kxwie-Studios/kiwi-native) — Java-to-Native (JNI) compiler for JDK 17+ with `StringConcatFactory` & `MULTIANEWARRAY` C11 codegen (`v1.1.0`)
+- [**kiwi-guard**](https://github.com/Kxwie-Studios/kiwi-guard) — Java obfuscator for JDK 17+ with `ConstantDynamic` strings, bijective switches, nested/affine MBA & mod framework protection (`v2.3.0`)
+- [**kiwi-native**](https://github.com/Kxwie-Studios/kiwi-native) — Java-to-Native (JNI) compiler for JDK 17+ with encrypted JNI metadata, C-level CFG flattening & anti-debug loader (`v1.2.0`)
 - [**kiwi-vm**](https://github.com/Kxwie-Studios/kiwi-vm) — Rust bytecode VM & obfuscator with authenticated proofs, CFV opcodes & quadratic MBA (`v1.2.0`)
 - [**kiwi-shield**](https://github.com/Kxwie-Studios/kiwi-shield) — Rust AST CFG-flattening & Windows anti-tamper crate (`v1.2.0`)
-- [**pe-lens**](https://github.com/Kxwie-Studios/pe-lens) — PE32+ binary analyzer & standalone desktop GUI workstation in Rust (`v2.1.0`)
+- [**pe-lens**](https://github.com/Kxwie-Studios/pe-lens) — PE32+ reverse-engineering desktop GUI workstation in pure safe Rust with x86/x64 disasm, crypto scan, live hex & YARA (`v2.2.0`)
 - [**evalspec**](https://github.com/Kxwie-Studios/evalspec) — LLM & agent evaluation harness in Python (`v1.0.0`)
 - **Kiwi Tweaks** — Windows latency and performance optimization tool
 
