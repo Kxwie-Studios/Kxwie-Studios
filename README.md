@@ -1,26 +1,26 @@
 ### Lukas Seidl
 
-Systems, reverse engineering, and applied AI developer in Salzburg, Austria. Creator and maintainer of [**KiwiTweaks**](https://kiwitweaks.net).
+Software engineer and cybersecurity specialist in Salzburg, Austria.
 
-Building native Windows optimization & anti-tamper software, Java/JNI and Rust obfuscators, desktop PE32+ reverse-engineering tools, and deterministic LLM evaluation harnesses.
+I built a visitor management system, an internal sales AI agent, and worked on application security at **Siconnex** in summer 2026, and I'm joining **Red Bull IT** in 2027. Most of my own time goes into Windows internals, JVM bytecode, binary analysis, and native desktop tools.
 
-**Flagship Product**
+**Main product**
 
-- [**KiwiTweaks**](https://kiwitweaks.net) (`v2.5.0`) — Native Windows 10 & 11 optimization suite built with Rust, Tauri v2, React 19, Next.js 16 & Cloudflare Workers. Ships 358 hardware-filtered reversible tweaks, live AMI Aptio IV/V UEFI BIOS tuning, PCIe MSI-X & IRQ System Lab, 38 Auto Game-Launch profiles, Windows Update Drift Shield, and WAL SQLite + VSS transactional rollback — hardened in production with `kiwi-vm` and `kiwi-shield` ([`kiwitweaks-releases`](https://github.com/Kxwie-Studios/kiwitweaks-releases)).
+- [**KiwiTweaks**](https://kiwitweaks.net) (`v2.5.0`): Native Windows 10/11 tuning app written in Rust and Tauri v2 (with a Next.js 16 and Cloudflare Workers backend). Ships 358 hardware-filtered tweaks, live AMI Aptio IV/V UEFI BIOS diffing, PCIe MSI-X controls, 0.50ms auto-boost across 38 games, and local WAL SQLite + VSS rollback. Hardened with `kiwi-vm` and `kiwi-shield` ([releases & checksums](https://github.com/Kxwie-Studios/kiwitweaks-releases)).
 
-**Open Source**
+**Open source**
 
-- [**pe-lens**](https://github.com/Kxwie-Studios/pe-lens) (`v2.3.0`) — Memory-safe Rust PE32+ reverse-engineering workstation & GUI with x86/x64/ARM64 EntryPoint disasm, clickable CFG SVG, .NET CLR metadata, live pattern search & YARA export
-- [**kiwi-guard**](https://github.com/Kxwie-Studios/kiwi-guard) (`v2.4.0`) — 22-pass Java 17+ bytecode obfuscator on ASM 9 with `ConstantDynamic` strings, bijective switches, MBA, Quilt/Fabric/NeoForge/Mixin guards & ProGuard stack-trace retracing
-- [**kiwi-native**](https://github.com/Kxwie-Studios/kiwi-native) (`v1.3.0`) — Java-to-Native (JNI) compiler for JDK 17+ with atomic global JNI caches, loop frame compaction, indy/condy bridges, runtime-keyed C CFG flattening & multi-TU native builds
-- [**kiwi-vm**](https://github.com/Kxwie-Studios/kiwi-vm) (`v1.3.0`) — Polymorphic Rust bytecode VM & obfuscator with 30-slot v2 policies, key-release proofs, Dijkstra CFG step floors, quadratic MBA & silent ARX tamper diffusion
-- [**kiwi-shield**](https://github.com/Kxwie-Studios/kiwi-shield) (`v1.3.0`) — Zero-unsafe AST CFG-flattening & Windows runtime anti-tamper crate with `LdrLockLoaderLock` PEB pinning, PE/IAT/Segment Heap checks, Trailer v2 & TPM 2.0 DPoP attestation
-- [**evalspec**](https://github.com/Kxwie-Studios/evalspec) (`v2.0.0`) — Zero-dependency Python LLM & agent evaluation harness with OpenAI/Anthropic/Gemini/Ollama adapters, multi-turn tool loops, USD cost caps, SQLite WAL caching & single-file HTML dashboards
+- [**pe-lens**](https://github.com/Kxwie-Studios/pe-lens) (`v2.3.0`): Zero-unsafe Rust PE32+ inspector and local browser UI with x86/x64/ARM64 entry-point disasm, clickable CFG SVG, .NET CLR metadata, live wildcard search, and YARA export.
+- [**kiwi-guard**](https://github.com/Kxwie-Studios/kiwi-guard) (`v2.4.0`): 22-pass Java 17+ bytecode obfuscator on ASM 9 with ConstantDynamic strings, state-machine CFF, Quilt/Fabric/NeoForge/@Mixin guards, `CheckClassAdapter` verification, and ProGuard retrace.
+- [**kiwi-native**](https://github.com/Kxwie-Studios/kiwi-native) (`v1.3.0`): Java-to-C11 JNI compiler for JDK 17+ with private `$kn_cd_*`/`$kn_id_*` bridges, atomic handle caches, loop frame compaction under `-Xcheck:jni`, and parallel C translation units.
+- [**kiwi-vm**](https://github.com/Kxwie-Studios/kiwi-vm) (`v1.3.0`): Build-keyed polymorphic Rust bytecode VM where tamper signals mix into a sticky ARX poison word so derived release keys diverge without a patchable branch.
+- [**kiwi-shield**](https://github.com/Kxwie-Studios/kiwi-shield) (`v1.3.0`): Zero-unsafe AST CFG flattener (`#[kiwi_obf]`) and Windows anti-tamper crate with `LdrLockLoaderLock` PEB pinning, `ntdll` syscall and Segment Heap checks, and CNG TPM 2.0 DPoP signing.
+- [**evalspec**](https://github.com/Kxwie-Studios/evalspec) (`v2.0.0`): Zero-dependency Python LLM and agent eval runner with OpenAI, Anthropic, Gemini, and Ollama adapters, multi-turn mock tool loops, SQLite caching, USD cost caps, and standalone HTML diff reports.
 
 **Stack**
 
-`Rust` · `Tauri v2` · `Win32 / UEFI / PE32+` · `Java / ASM 9` · `C11 / JNI` · `TypeScript / Next.js 16` · `Cloudflare Workers` · `Python` · `Applied AI`
+`Rust` · `Java (17/21/25)` · `C11 / JNI` · `Win32 / PE32+ / UEFI` · `TypeScript` · `Next.js 16` · `Cloudflare Workers` · `Python`
 
 ---
 
-[kiwitweaks.net](https://kiwitweaks.net) · [kxwie-studios.github.io](https://kxwie-studios.github.io) · [lukas.seidl1304@icloud.com](mailto:lukas.seidl1304@icloud.com)
+[Portfolio](https://kxwie-studios.github.io) · [CV](https://kxwie-studios.github.io/cv.html) · [kiwitweaks.net](https://kiwitweaks.net) · [lukas.seidl1304@icloud.com](mailto:lukas.seidl1304@icloud.com)
