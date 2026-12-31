@@ -20,9 +20,9 @@ I built a visitor management system, an internal sales AI agent, and worked on a
 - [**kiwi-shield**](https://github.com/Kxwie-Studios/kiwi-shield) (`v1.5.0`): Zero-unsafe AST CFG flattener (`#[kiwi_obf]`), indirect x64 syscall anti-debug dispatcher, DLL-safe PE/vault integrity, `kiwi-shield-seal` PE sealer CLI, `PEB.ApiSetMap` v6 pinning, and low-S CNG TPM 2.0 DPoP signing.
 - [**evalspec**](https://github.com/Kxwie-Studios/evalspec) (`v2.2.0`): Zero-dependency Python LLM and agent eval runner with record/replay JSONL cassettes, paired bootstrap CIs, stateful `mock_tools`, prompt-cached billing, `evalspec matrix` Pareto charts, JUnit/SARIF output, and flat desktop HTML workbenches.
 
-**Stack**
+**Languages**
 
-`Rust` · `C++17 / LLVM` · `Java (17/21/25)` · `C11 / JNI` · `Win32 / PE32+ / UEFI` · `TypeScript` · `Next.js 16` · `Cloudflare Workers` · `Python`
+`Rust` · `C` · `C++` · `C#` · `Java` · `Python` · `TypeScript` · `JavaScript` · `HTML` · `CSS` · `PowerShell` · `Batch`
 
 ---
 
